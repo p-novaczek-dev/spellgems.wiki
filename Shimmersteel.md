@@ -1,4 +1,4 @@
 Crafting material.
 
 ### Crafting
-Infusing Iron Ingot with Diamond and 2 Mana
+[Mana Infuser](Mana-Infuser): Infusing Iron Ingot with Diamond and 2 Mana.
