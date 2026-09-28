@@ -1,1 +1,1 @@
-Spellgems Wiki
+[Getting Started](Getting Started)
