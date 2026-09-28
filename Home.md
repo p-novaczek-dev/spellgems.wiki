@@ -1,2 +1,2 @@
-# Gameplay
+### Gameplay
 [Getting Started](Getting-Started)
