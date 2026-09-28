@@ -4,4 +4,4 @@ Plant them on farmland to get more of it. Smelt it in a furnace to [Mana Essence
 
 Cast spells:
 * [Wand](Wand): manual casting
-* [Spell Dispenser](Spell-Dispenser): Automated casting
+* [Spell Dispenser](Spell-Dispenser): automated casting
