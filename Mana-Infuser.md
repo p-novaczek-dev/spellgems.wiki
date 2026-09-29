@@ -1,4 +1,4 @@
-Machine for crafting items. Uses Mana as fuel which is supplied by Mana Essence.
+Machine for crafting items. Uses Mana as fuel which is supplied by [Mana Essence](Mana-Essence).
 ### Recipes
 | Infusing Item | Infused Item | Output Item |
 | --- | --- | --- |
