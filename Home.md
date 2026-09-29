@@ -1,3 +1,3 @@
 ### Gameplay
-[Getting Started](Getting-Started)
-[Spell Gems](Spell-Gems)
+* [Getting Started](Getting-Started)
+* [Spell Gems](Spell-Gems)
