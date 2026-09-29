@@ -5,7 +5,7 @@ Crafted in the [Mana Infuser](Mana-Infuser), infusing [Raw Spell Gem](Raw-Spell-
 |---|---|---|
 | Projectile | Arrow | Shoots a damaging projectile |
 | Nova | Gunpowder | Area damage and knockback |
-| Vortex | Slime Ball | Pulls entities and loose items toward the target location |
+| Vortex | Slime Ball | Pulls entities toward the target location |
 
 ### Utility
 | Spell | Infusing item | Description |
