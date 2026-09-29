@@ -16,5 +16,3 @@ Crafted in the [Mana Infuser](Mana-Infuser), infusing [Raw Spell Gem](Raw-Spell-
 | Potion | Glass Bottle | Can be enchanted with any potion |
 | Transmute | Amethyst Shard | Turns specific blocks into other blocks |
 | Item Transport | Chest | Moves items from the targeted inventory into a bound inventory |
-
-### Casting
