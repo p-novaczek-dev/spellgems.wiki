@@ -1,7 +1,4 @@
-Crop that can be planted on farmland. 
+Crop that can be planted on farmland. Can be smelted into [Mana Essence](Mana-Essence).
 
 ### Loot
 Found in village loot chests.
-
-### Crafting
-Can be smelted in the furnance to Mana Essence.
