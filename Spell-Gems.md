@@ -1,9 +1,15 @@
 Crafted in the [Mana Infuser](Mana-Infuser), infusing [Raw Spell Gem](Raw-Spell-Gem) with one of the below infusing items.
+
+### Combat
 | Spell | Infusing item | Description |
 |---|---|---|
 | Projectile | Arrow | Shoots a damaging projectile |
 | Nova | Gunpowder | Area damage and knockback |
 | Vortex | Slime Ball | Pulls entities and loose items toward the target location |
+
+### Utility
+| Spell | Infusing item | Description |
+|---|---|---|
 | Blink | Ender Pearl | Short range teleport |
 | Magnet | Redstone Dust | Pull nearby items |
 | Place Block | Cobblestone | Places a random block from the hotbar |
