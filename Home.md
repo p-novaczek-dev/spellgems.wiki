@@ -1,5 +1,5 @@
 ### Gameplay
 * [Getting Started](Getting-Started)
-* [Spell Gems](Spell-Gems) / [Spell Enchantments](Spell-Enchantments)
+* [Spells](Spells)
 * [Tools](Tools)
 * [Blocks](Blocks)
