@@ -47,4 +47,4 @@ Enchant [Spell Gems](Spell-Gems) or [Books](Spell-Tome) in the [Spell Enchanting
 | Silk Touch | Drops blocks intact | Break Block |
 | Extend | Increases range | Blink, Magnet |
 | Void | Destroys items that do not fit in the bound inventory | Item Transport |
-| [potion] | Imbue gem with any potion effect | Potion |
+| [potion-name] | Imbue gem with any potion effect | Potion |
