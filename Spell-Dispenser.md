@@ -1,0 +1,1 @@
+Casts the inserted [Spell Gem](Spell-Gems) on redstone pulse.
