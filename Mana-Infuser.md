@@ -1,5 +1,5 @@
 Machine for crafting items. Uses Mana as fuel which is supplied by [Mana Essence](Mana-Essence).
-### Recipes
+## Recipes
 | Infusing Item | Infused Item | Output Item |
 | --- | --- | --- |
 | Diamond | Iron Ingot | [Shimmersteel](Shimmersteel) |
