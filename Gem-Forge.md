@@ -1,6 +1,6 @@
 Tool Station for working with gems.
 
-## Applications
+## Recipes
 * **Apply Spell Tome:**
 Apply the [enchantments](Spell-Enchantments) of [Spell Tomes](Spell-Tome) to [Spell Gems](Spell-Gems).
 * **Craft Greater Spell Gem:**
