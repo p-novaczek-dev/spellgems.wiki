@@ -22,5 +22,5 @@ Can be enchanted in the [Spell Enchanting Table](Spell-Enchanting-Table) and use
 | Grow | Bone Meal | Applies bone meal from the hotbar to nearby crops |
 | Geode Resonance | Nether Quartz | Jumps between nearby budding geodes, growing and harvesting clusters |
 | Potion | Glass Bottle | Can be enchanted with any potion |
-| Transmute | Amethyst Shard | Turns specific blocks into other blocks |
+| [Transmute](Transmute) | Amethyst Shard | Turns specific blocks into other blocks |
 | Item Transport | Chest | Moves items from the targeted inventory into a bound inventory |
