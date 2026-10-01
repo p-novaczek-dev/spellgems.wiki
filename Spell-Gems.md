@@ -1,5 +1,7 @@
 Crafted in the [Mana Infuser](Mana-Infuser), infusing [Raw Spell Gem](Raw-Spell-Gem) with one of the below infusing items.
 
+Can be enchanted in the [Spell Enchanting Table](Spell-Enchanting-Table) and used in the [Gem Forge](Gem-Forge).
+
 ### Combat
 | Spell | Infusing item | Description |
 |---|---|---|
