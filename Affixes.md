@@ -1,4 +1,4 @@
-Additional Effects for [Combat gems](Spell-Gems#combat).
+Additional Effects for [Combat gems](Spell-Gems#combat). Obtained by enchanting [Books](Spell-Tome) in the [Spell Enchanting Table](Spell-Enchanting-Table).
 | Name | Description |
 |---|---|
 | Looting | Increases mob drops |
