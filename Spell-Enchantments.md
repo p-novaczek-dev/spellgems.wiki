@@ -1,4 +1,5 @@
-Enchant [Spell Gems](Spell-Gems) or [Books](Spell-Tome) in the [Spell Enchanting Table](Spell-Enchanting-Table).
+Enchant [Spell Gems](Spell-Gems) or [Books](Spell-Tome) in the [Spell Enchanting Table](Spell-Enchanting-Table). 
+Combat gems can hold multiple [Affixes](affixes) but only one modifier, and one on-hit enchantment.
 
 ### Combat modifiers
 
